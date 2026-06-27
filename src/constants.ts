@@ -21,6 +21,7 @@ export const DEFAULT_SETTINGS: ObsidianGitSettings = {
     disablePush: false,
     pullBeforePush: true,
     squashCommitsBeforePush: false,
+    commitAndSyncOnQuit: false,
     disablePopups: false,
     showErrorNotices: true,
     disablePopupsForNoChanges: false,
